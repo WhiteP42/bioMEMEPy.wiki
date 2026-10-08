@@ -20,6 +20,12 @@ once. This is the standard mode motif discovery tools use and, at this point, ZO
 since it also provides the functionality that OOPS provides.
 
 **0.3.0**
+- Implementation of variable length motifs, eliminating the need to add a precise motif length.
+
+**0.4.0**
 - Implementation of the ANR algorithm, which assumes the motif appears multiple times per sequence.
+
+**1.0.0**
+- Finalization of features, debugging and mantainance.
 
 *Roadmap may expand or reduce in size during the development of this project as needs arise.*
