@@ -1,4 +1,4 @@
-`## BioMEMEPy: Motif discovery by MEME algorithm.
+## BioMEMEPy: Motif discovery by MEME algorithm.
 
 Welcome to the BioMEMEPy documentation!
 
